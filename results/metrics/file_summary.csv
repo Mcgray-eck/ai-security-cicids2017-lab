@@ -1,0 +1,9 @@
+﻿file,rows,columns,label_column,labels
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,225745,79,Label,DDoS; BENIGN
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,286467,79,Label,PortScan; BENIGN
+Friday-WorkingHours-Morning.pcap_ISCX.csv,191033,79,Label,BENIGN; Bot
+Monday-WorkingHours.pcap_ISCX.csv,529918,79,Label,BENIGN
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,288602,79,Label,BENIGN; Infiltration
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,170366,79,Label,BENIGN; Web Attack � Brute Force; Web Attack � XSS; Web Attack � Sql Injection
+Tuesday-WorkingHours.pcap_ISCX.csv,445909,79,Label,BENIGN; FTP-Patator; SSH-Patator
+Wednesday-workingHours.pcap_ISCX.csv,692703,79,Label,BENIGN; DoS Hulk; DoS GoldenEye; DoS slowloris; DoS Slowhttptest; Heartbleed

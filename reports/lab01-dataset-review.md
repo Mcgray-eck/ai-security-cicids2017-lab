@@ -61,3 +61,84 @@ The analysis will focus on:
 ## 7. Limitations
 
 This review is based on the official dataset description. Detailed label distribution, missing values, infinite values, and feature-level issues will be verified after downloading and inspecting the CSV files locally.
+
+## 8. Initial Dataset Inspection Result
+
+The downloaded CICIDS2017 MachineLearningCSV dataset was inspected locally. The raw CSV files were stored under `data/raw/`, but they were not uploaded to GitHub because they are large raw dataset files.
+
+The inspection was performed using:
+
+* `src/inspect_dataset.py`
+
+The generated summary files are:
+
+* `results/metrics/file_summary.csv`
+* `results/metrics/label_distribution.csv`
+
+## 9. Confirmed CSV Files
+
+The local dataset contains 8 CSV files:
+
+* `Monday-WorkingHours.pcap_ISCX.csv`
+* `Tuesday-WorkingHours.pcap_ISCX.csv`
+* `Wednesday-workingHours.pcap_ISCX.csv`
+* `Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv`
+* `Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv`
+* `Friday-WorkingHours-Morning.pcap_ISCX.csv`
+* `Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv`
+* `Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv`
+
+Each inspected CSV file has 79 columns.
+
+## 10. Confirmed Labels
+
+The initial inspection confirmed the following labels:
+
+* `BENIGN`
+* `DDoS`
+* `PortScan`
+* `Bot`
+* `Infiltration`
+* `FTP-Patator`
+* `SSH-Patator`
+* `DoS Hulk`
+* `DoS GoldenEye`
+* `DoS slowloris`
+* `DoS Slowhttptest`
+* `Heartbleed`
+* `Web Attack - Brute Force`
+* `Web Attack - XSS`
+* `Web Attack - Sql Injection`
+
+## 11. Initial Findings
+
+The dataset is highly imbalanced.
+
+The `Monday-WorkingHours.pcap_ISCX.csv` file contains only `BENIGN` traffic. Some attack labels have a very small number of samples compared to large classes such as `BENIGN`, `DoS Hulk`, `PortScan`, and `DDoS`.
+
+Because of this imbalance, model evaluation should not rely only on accuracy. This project should evaluate models using:
+
+* Precision
+* Recall
+* F1-score
+* Confusion matrix
+* False positive analysis
+* False negative analysis
+
+This is especially important because a high overall accuracy may hide poor detection performance on small attack classes.
+
+## 12. Updated Limitations
+
+This inspection only checks file-level row counts, column counts, and label distributions.
+
+The following items have not been analyzed yet:
+
+* Missing values
+* Infinite values
+* Duplicate rows
+* Feature distributions
+* Feature scaling requirements
+* Train/test split strategy
+* Baseline model performance
+
+These items will be handled in the next data inspection phase.

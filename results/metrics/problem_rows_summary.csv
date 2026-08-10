@@ -1,0 +1,9 @@
+﻿file,total_rows,problem_rows,problem_rate
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,225745,34,0.00015061241666482092
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,286467,371,0.0012950880904257732
+Friday-WorkingHours-Morning.pcap_ISCX.csv,191033,122,0.0006386331157444002
+Monday-WorkingHours.pcap_ISCX.csv,529918,437,0.0008246558901565902
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,288602,207,0.0007172507467030721
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,170366,135,0.0007924116314288062
+Tuesday-WorkingHours.pcap_ISCX.csv,445909,264,0.0005920490503667789
+Wednesday-workingHours.pcap_ISCX.csv,692703,1297,0.0018723753181377877

@@ -1,0 +1,14 @@
+﻿file,label,problem_rows,missing_flow_bytes,missing_flow_packets,positive_inf_flow_bytes,positive_inf_flow_packets,negative_inf_flow_bytes,negative_inf_flow_packets
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,BENIGN,32,4,0,28,32,0,0
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDoS,2,0,0,2,2,0,0
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,BENIGN,245,15,0,230,245,0,0
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PortScan,126,0,0,126,126,0,0
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BENIGN,112,28,0,84,112,0,0
+Friday-WorkingHours-Morning.pcap_ISCX.csv,Bot,10,0,0,10,10,0,0
+Monday-WorkingHours.pcap_ISCX.csv,BENIGN,437,64,0,373,437,0,0
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,BENIGN,207,18,0,189,207,0,0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,BENIGN,135,20,0,115,135,0,0
+Tuesday-WorkingHours.pcap_ISCX.csv,BENIGN,261,201,0,60,261,0,0
+Tuesday-WorkingHours.pcap_ISCX.csv,FTP-Patator,3,0,0,3,3,0,0
+Wednesday-workingHours.pcap_ISCX.csv,BENIGN,348,59,0,289,348,0,0
+Wednesday-workingHours.pcap_ISCX.csv,DoS Hulk,949,949,0,0,949,0,0

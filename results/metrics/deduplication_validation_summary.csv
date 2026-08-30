@@ -1,0 +1,2 @@
+﻿rows,expected_rows,row_count_ok,label_count,expected_label_count,label_count_ok,null_label_rows,validation_passed
+2520798,2520798,True,15,15,True,0,True

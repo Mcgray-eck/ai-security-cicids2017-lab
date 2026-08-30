@@ -1,0 +1,2 @@
+﻿total_test_rows,benign_rows,attack_rows,attacks_predicted_benign,attacks_detected_as_attack,binary_attack_recall,benign_predicted_attack,benign_false_alarm_rate
+504159,419011,85148,30102,55046,0.6464743740310988,1485,0.003544059702489911

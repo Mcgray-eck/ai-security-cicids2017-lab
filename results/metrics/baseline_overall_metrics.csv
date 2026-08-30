@@ -1,0 +1,2 @@
+﻿model,test_rows,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1
+SGDClassifier-log_loss,504159,0.9363871318373767,0.47549706089537325,0.2626426399811631,0.3171694334251438,0.932510783347446,0.9363871318373767,0.9270211160934868

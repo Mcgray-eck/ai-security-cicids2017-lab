@@ -1,0 +1,2 @@
+﻿model,train_rows,feature_count,class_count,batch_size,random_state
+SGDClassifier-log_loss,2016639,78,15,50000,42

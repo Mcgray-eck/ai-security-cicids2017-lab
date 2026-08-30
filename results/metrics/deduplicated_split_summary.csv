@@ -1,0 +1,2 @@
+﻿total_rows,train_rows,test_rows,actual_test_ratio,target_test_ratio,random_state,assignment_rows,duplicate_assignments,validation_passed
+2520798,2016639,504159,0.19999976198013486,0.2,42,2520798,0,True

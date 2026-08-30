@@ -29,3 +29,5 @@ logs/*
 !logs/sanitized/
 logs/sanitized/*
 !logs/sanitized/README.md
+
+results/models/
